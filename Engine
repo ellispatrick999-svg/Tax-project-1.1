@@ -1,0 +1,5 @@
+tax_engine/core/engine.py  # orchestrates calculations
+tax_engine/rules/federal/income.py  # income rules
+tax_engine/rules/federal/deductions.py  # standard deduction, etc.
+tax_engine/rules/federal/credits.py  # child tax, etc.
+tax_engine/rules/federal/tax_tables.py  # 2026 brackets
