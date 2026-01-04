@@ -1,0 +1,23 @@
+tests/unit/test_tax_engine.py
+# tests/unit/test_tax_engine.py
+import unittest
+from tax_engine.core.engine import calculate_tax  # import your function
+
+class TestTaxEngine(unittest.TestCase):
+    def test_standard_w2(self):
+        # Example input for a standard W-2 employee
+        income = 50000
+        deductions = 12550  # standard deduction
+        expected_tax = 4325  # hypothetical value for testing
+
+        result = calculate_tax(income, deductions)
+        self.assertEqual(result, expected_tax)
+
+    def test_zero_income(self):
+        income = 0
+        deductions = 0
+        expected_tax = 0
+        self.assertEqual(calculate_tax(income, deductions), expected_tax)
+
+if __name__ == "__main__":
+    unittest.main()
